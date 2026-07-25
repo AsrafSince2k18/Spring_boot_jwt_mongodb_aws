@@ -1,0 +1,33 @@
+
+
+spring:
+  application:
+    name: notesjwt
+
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+  mongodb:
+    uri: ${MONGO_URI}
+    database: notesJwtS3
+
+  data:
+    mongodb:
+      auto-index-creation: true
+
+
+
+aws:
+  s3:
+    access_key: ${ACCESS_KEY}
+    secret_key: ${SECRET_KEY}
+    region: ${REGION}
+    bucket_name: ${BUCKET_NAME}
+    pre_signed_url_expiry: ${PRESIGNED_URL_EXPIRY}
+
+
+SECRET_KEY_JWT: ${SECRET_KEY_JWT}
+API_KEY: ${API_KEY}
+
